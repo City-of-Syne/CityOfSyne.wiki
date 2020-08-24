@@ -1,4 +1,5 @@
-Skill                         To Max                       SP Cost
+```Skill                         To Max                       SP Cost
+
 Name                          Rank                [First Rank / Addtl Ranks]
 ------------------------------------------------------------------------------
 Shield Basics                     50                       12 / 6
@@ -13,4 +14,7 @@ Shield Charge                     50                       16 / 8
 Shield Pushback                   50                       14 / 7
 ______________________________________________________________________________
 
-Trained by Hadley: Walk to Crossroads. Walk E 2 SE 2 S
+```
+### Trainers
+#### Farshire
+Hadley: Walk to Crossroads. Walk E 2 SE 2 S

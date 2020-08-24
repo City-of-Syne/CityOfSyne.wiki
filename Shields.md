@@ -13,7 +13,6 @@ Shield Leg Crush                  50                       16 / 8
 Shield Charge                     50                       16 / 8
 Shield Pushback                   50                       14 / 7
 ______________________________________________________________________________
-
 ```
 ### Trainers
 #### Farshire

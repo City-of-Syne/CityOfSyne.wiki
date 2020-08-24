@@ -21,6 +21,7 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
   * Staves
   * Polearms
   * Unarmed
+  * (Shields)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields]
  
 ### Non-Combat
   * Healing                

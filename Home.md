@@ -1,4 +1,4 @@
-# Dark Realms: City of Syne
+[Clubs](https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs)# Dark Realms: City of Syne
 ## Lore
 Rome has fallen.
  
@@ -16,12 +16,12 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
   * Knives                
   * Swords
   * Spears                
-  * (Clubs)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs]
-  * (Axes)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes]
+  * [Clubs](https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs)
+  * [Axes](https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes)
   * Staves
   * Polearms
   * Unarmed
-  * (Shields)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields]
+  * [Shields]([https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields)
  
 ### Non-Combat
   * Healing                

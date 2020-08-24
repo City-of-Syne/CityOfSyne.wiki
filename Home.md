@@ -16,8 +16,8 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
   * Knives                
   * Swords
   * Spears                
-  * Clubs
-  * Axes
+  * (Clubs)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs]
+  * (Axes)[https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes]
   * Staves
   * Polearms
   * Unarmed

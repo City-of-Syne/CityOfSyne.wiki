@@ -18,11 +18,11 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
 ### Combat
   * [Knives](https://github.com/PatrickDattilio/CityOfSyne/wiki/Knives)                
   * [Swords](https://github.com/PatrickDattilio/CityOfSyne/wiki/Swords)
-  * Spears                
+  * [Spears](https://github.com/PatrickDattilio/CityOfSyne/wiki/Spears)                   
   * [Clubs](https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs)
   * [Axes](https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes)
   * Staves
-  * Polearms
+  * [Polearms](https://github.com/PatrickDattilio/CityOfSyne/wiki/Polearms)    
   * Unarmed
   * [Shields](https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields)
  

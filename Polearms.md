@@ -19,3 +19,13 @@ ______________________________________________________________________________
 ### Trainers
 #### Farshire
 Gilas: Walk to Oberon and Gil
+### Weapon Choices
+* Tin Halberd
+   * Speed Factor: 4
+* Iron Halberd
+   * Speed Factor: 4
+* Tin poleaxe
+   * Speed Factor: 2
+* Steel Poleaxe
+   * Speed Factor: 2
+* Steel War Scythe

@@ -18,4 +18,4 @@ Staff Feint                       50                       24 / 12
 ______________________________________________________________________________```
 ### Trainers
 #### Farshire
-Loberus: Walk to Oberyn and Gil. N W
+Loberus: Walk to Oberyn and Gil. Walk N W

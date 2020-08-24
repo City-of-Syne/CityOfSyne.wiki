@@ -23,7 +23,7 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
   * [Axes](https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes)
   * [Staves](https://github.com/PatrickDattilio/CityOfSyne/wiki/Staves)
   * [Polearms](https://github.com/PatrickDattilio/CityOfSyne/wiki/Polearms)    
-  * Unarmed
+  * [Unarmed](https://github.com/PatrickDattilio/CityOfSyne/wiki/Unarmed)
   * [Shields](https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields)
  
 ### Non-Combat

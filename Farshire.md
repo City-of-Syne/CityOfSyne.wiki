@@ -1,0 +1,1 @@
+![Farshire Waypoints](https://cdn.discordapp.com/attachments/743198429026582661/747302822252642385/CoS-Farshire-Waypoints.png)

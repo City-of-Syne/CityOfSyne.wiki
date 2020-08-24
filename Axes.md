@@ -18,4 +18,4 @@ ______________________________________________________________________________
 ```
 ### Trainers
 #### Farshire
-Hulvin: Walk to Crossroads. Walk E 2 SE 2 E 5 S
+Hulvin: Walk to Elza and Lune. W S

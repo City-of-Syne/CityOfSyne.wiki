@@ -17,4 +17,4 @@ ______________________________________________________________________________
 ```
 ### Trainers
 #### Farshire
-Hadley: Walk to Crossroads. Walk E 2 SE 2 S
+Hadley: Walk to Blacksmith Hadley

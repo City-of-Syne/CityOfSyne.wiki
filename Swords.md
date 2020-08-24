@@ -1,8 +1,6 @@
-Elza is teaching...
-
-Skill                         To Max                       SP Cost
+```Skill                         To Max                       SP Cost
 Name                          Rank                [First Rank / Addtl Ranks]
-------------------------------------------------------------------------------
+______________________________________________________________________________
 Sword Basics                      50                       22 / 11
 Sword Slash                       50                       22 / 11
 Sword Stab                        50                       22 / 11
@@ -16,4 +14,8 @@ Sword Low Block                   50                       26 / 13
 Sword Cross Block                 50                       24 / 12
 Sword Disarm                      50                       24 / 12
 Sword Feint                       50                       24 / 12
-
+______________________________________________________________________________
+```
+### Trainers
+#### Farshire
+Elza: Walk to Elza and Lune. NE

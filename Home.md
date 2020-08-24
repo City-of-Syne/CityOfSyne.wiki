@@ -13,15 +13,15 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
 ## Skillsets
 
 ### Combat
-  * Knives                
-  * Swords
+  * [Knives](https://github.com/PatrickDattilio/CityOfSyne/wiki/Knives)                
+  * [Swords](https://github.com/PatrickDattilio/CityOfSyne/wiki/Swords)
   * Spears                
   * [Clubs](https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs)
   * [Axes](https://github.com/PatrickDattilio/CityOfSyne/wiki/Axes)
   * Staves
   * Polearms
   * Unarmed
-  * [Shields]([https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields)
+  * [Shields](https://github.com/PatrickDattilio/CityOfSyne/wiki/Shields)
  
 ### Non-Combat
   * Healing                

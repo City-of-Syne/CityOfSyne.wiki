@@ -19,3 +19,11 @@ ______________________________________________________________________________
 ### Trainers
 #### Farshire
 Lune: Walk to Elza and Lune. NE
+
+### Weapon Choices
+* Tin Knife
+* Bronze Knife
+* Iron Dagger
+* Bronze Dagger
+* Bronze Consiqueda
+* Steel Rondel

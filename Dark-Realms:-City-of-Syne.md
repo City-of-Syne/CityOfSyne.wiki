@@ -1,5 +1,3 @@
-# Dark Realms: City of Syne
-
 ## Lore
 Rome has fallen.
  

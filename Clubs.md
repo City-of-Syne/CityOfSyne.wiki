@@ -16,4 +16,4 @@ ______________________________________________________________________________
 ```
 ### Trainers
 #### Farshire 
-Borwin: Walk to Crossroads. Walk E 2 SE 2 E 5 S
+Borwin: Walk to Elza and Lune. W S

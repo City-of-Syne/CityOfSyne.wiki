@@ -1,4 +1,4 @@
-[Clubs](https://github.com/PatrickDattilio/CityOfSyne/wiki/Clubs)# Dark Realms: City of Syne
+# Dark Realms: City of Syne
 ## Lore
 Rome has fallen.
  

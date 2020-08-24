@@ -10,6 +10,9 @@ Man has been cast into an age of darkness. Amidst the rubble, a city of people f
   * Communication
   * Emotes
 
+## Locations
+  * [Farshire](https://github.com/PatrickDattilio/CityOfSyne/wiki/Farshire)
+
 ## Skillsets
 
 ### Combat
